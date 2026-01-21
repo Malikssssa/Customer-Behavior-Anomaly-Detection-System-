@@ -1,0 +1,1001 @@
+user_id,signup_date,plan_type,region,customer_segment
+U0001,2022-04-13,Free,Asia,SMB
+U0002,2023-03-12,Free,Asia,SMB
+U0003,2022-09-28,Basic,Asia,SMB
+U0004,2022-04-17,Basic,Asia,Enterprise
+U0005,2022-03-13,Basic,North America,SMB
+U0006,2023-12-02,Free,Asia,Consumer
+U0007,2022-01-21,Premium,Europe,SMB
+U0008,2023-09-07,Basic,Europe,Consumer
+U0009,2022-05-02,Basic,North America,SMB
+U0010,2023-04-12,Premium,Europe,Consumer
+U0011,2022-08-03,Premium,Europe,Consumer
+U0012,2022-11-27,Free,Asia,Consumer
+U0013,2023-04-04,Free,Europe,Consumer
+U0014,2022-03-29,Premium,North America,Consumer
+U0015,2023-01-08,Basic,Asia,Consumer
+U0016,2022-04-10,Free,South America,Consumer
+U0017,2023-10-26,Basic,Asia,Consumer
+U0018,2022-05-11,Premium,North America,SMB
+U0019,2023-10-24,Basic,Asia,Consumer
+U0020,2022-11-05,Basic,Asia,Consumer
+U0021,2022-12-10,Premium,North America,SMB
+U0022,2023-05-07,Free,Asia,Consumer
+U0023,2023-02-18,Free,North America,Consumer
+U0024,2023-01-21,Basic,North America,SMB
+U0025,2022-07-11,Premium,South America,SMB
+U0026,2022-10-04,Free,Europe,Consumer
+U0027,2022-06-10,Basic,Europe,Consumer
+U0028,2023-04-05,Basic,Asia,Enterprise
+U0029,2022-11-10,Basic,Asia,SMB
+U0030,2022-01-22,Basic,South America,Consumer
+U0031,2022-09-10,Premium,South America,SMB
+U0032,2023-07-15,Basic,South America,Consumer
+U0033,2023-04-20,Basic,North America,Consumer
+U0034,2022-02-28,Basic,South America,Consumer
+U0035,2023-05-26,Basic,South America,SMB
+U0036,2023-11-13,Free,Asia,Consumer
+U0037,2023-04-21,Free,South America,SMB
+U0038,2023-12-01,Basic,North America,Consumer
+U0039,2022-07-09,Free,North America,Consumer
+U0040,2023-11-18,Free,Asia,Consumer
+U0041,2023-07-17,Basic,South America,SMB
+U0042,2023-07-21,Basic,South America,Consumer
+U0043,2022-09-01,Free,North America,Consumer
+U0044,2023-05-20,Basic,South America,SMB
+U0045,2022-05-11,Basic,South America,Consumer
+U0046,2023-04-30,Free,South America,Enterprise
+U0047,2023-10-09,Premium,Europe,Consumer
+U0048,2022-01-21,Basic,Asia,SMB
+U0049,2022-06-16,Basic,Europe,Consumer
+U0050,2022-10-01,Basic,Asia,Enterprise
+U0051,2023-01-23,Premium,North America,Consumer
+U0052,2023-08-24,Basic,South America,Consumer
+U0053,2022-11-12,Basic,Asia,Consumer
+U0054,2022-01-14,Basic,Europe,Consumer
+U0055,2022-08-30,Free,South America,Consumer
+U0056,2022-12-12,Free,North America,Enterprise
+U0057,2023-07-19,Basic,Asia,Consumer
+U0058,2022-12-06,Basic,Asia,SMB
+U0059,2022-04-02,Basic,Asia,SMB
+U0060,2023-01-02,Free,South America,SMB
+U0061,2023-03-31,Basic,Europe,Consumer
+U0062,2023-03-04,Free,Europe,Consumer
+U0063,2023-05-24,Basic,Asia,SMB
+U0064,2022-02-04,Basic,North America,Enterprise
+U0065,2022-07-25,Basic,North America,Consumer
+U0066,2022-03-22,Basic,Europe,Consumer
+U0067,2023-07-16,Basic,North America,Consumer
+U0068,2023-01-23,Basic,Europe,Enterprise
+U0069,2022-01-02,Basic,Asia,Consumer
+U0070,2023-01-25,Free,Europe,Consumer
+U0071,2023-07-20,Basic,Europe,SMB
+U0072,2022-04-16,Basic,Asia,Consumer
+U0073,2023-04-22,Basic,North America,Consumer
+U0074,2023-12-04,Basic,Europe,SMB
+U0075,2023-02-06,Premium,Europe,Enterprise
+U0076,2023-12-31,Premium,Asia,Consumer
+U0077,2023-07-10,Free,North America,Consumer
+U0078,2022-06-11,Free,Europe,Consumer
+U0079,2022-07-21,Basic,Asia,Consumer
+U0080,2022-09-27,Free,Europe,SMB
+U0081,2022-09-28,Basic,South America,Consumer
+U0082,2023-04-01,Premium,Asia,Consumer
+U0083,2023-04-07,Free,North America,Consumer
+U0084,2023-12-28,Free,North America,Consumer
+U0085,2022-09-09,Free,North America,Consumer
+U0086,2023-12-03,Basic,North America,SMB
+U0087,2022-10-23,Basic,Europe,Consumer
+U0088,2023-12-26,Free,Europe,SMB
+U0089,2023-12-21,Premium,North America,SMB
+U0090,2022-12-04,Basic,North America,Consumer
+U0091,2022-02-22,Free,North America,Consumer
+U0092,2022-08-05,Basic,Europe,Consumer
+U0093,2022-07-07,Basic,North America,Consumer
+U0094,2023-01-15,Free,North America,Consumer
+U0095,2023-05-08,Free,South America,Consumer
+U0096,2022-02-10,Free,South America,Consumer
+U0097,2022-06-06,Free,North America,SMB
+U0098,2022-01-15,Premium,Asia,Consumer
+U0099,2022-03-06,Premium,North America,SMB
+U0100,2023-06-05,Free,South America,Consumer
+U0101,2022-12-10,Free,Asia,SMB
+U0102,2022-05-09,Free,Asia,Consumer
+U0103,2023-10-10,Free,North America,Consumer
+U0104,2023-04-17,Premium,South America,SMB
+U0105,2022-03-04,Free,South America,Consumer
+U0106,2022-05-19,Free,Asia,Consumer
+U0107,2023-05-14,Free,North America,Enterprise
+U0108,2023-08-16,Basic,Europe,Consumer
+U0109,2023-01-27,Free,Europe,Consumer
+U0110,2023-11-06,Basic,South America,SMB
+U0111,2023-02-23,Free,Europe,SMB
+U0112,2022-10-16,Basic,South America,SMB
+U0113,2023-01-14,Basic,South America,Consumer
+U0114,2023-05-05,Free,South America,SMB
+U0115,2022-08-19,Basic,Europe,Consumer
+U0116,2022-02-10,Premium,South America,SMB
+U0117,2022-01-28,Premium,Asia,Enterprise
+U0118,2022-05-15,Basic,North America,SMB
+U0119,2022-07-20,Basic,North America,SMB
+U0120,2022-02-02,Premium,South America,Consumer
+U0121,2022-02-17,Basic,North America,SMB
+U0122,2023-05-18,Free,Europe,SMB
+U0123,2023-02-11,Premium,Europe,Consumer
+U0124,2023-07-28,Free,North America,SMB
+U0125,2023-12-29,Basic,Europe,Consumer
+U0126,2022-04-09,Free,North America,SMB
+U0127,2023-11-15,Free,North America,SMB
+U0128,2023-12-27,Free,North America,SMB
+U0129,2023-07-01,Basic,South America,Consumer
+U0130,2023-09-05,Free,North America,Consumer
+U0131,2023-04-07,Free,South America,Consumer
+U0132,2023-10-05,Free,North America,Enterprise
+U0133,2022-01-05,Basic,North America,Consumer
+U0134,2022-08-06,Premium,North America,Consumer
+U0135,2023-05-18,Basic,Europe,SMB
+U0136,2023-02-02,Basic,South America,Consumer
+U0137,2023-01-28,Premium,South America,SMB
+U0138,2022-07-26,Basic,North America,SMB
+U0139,2022-01-15,Free,North America,SMB
+U0140,2023-07-08,Free,Europe,Consumer
+U0141,2023-04-06,Free,Europe,Consumer
+U0142,2023-11-22,Free,Europe,Consumer
+U0143,2023-07-29,Basic,South America,Consumer
+U0144,2022-08-29,Basic,South America,Consumer
+U0145,2023-07-18,Free,South America,Consumer
+U0146,2022-04-06,Basic,North America,SMB
+U0147,2023-04-30,Basic,South America,SMB
+U0148,2023-02-11,Free,Asia,Consumer
+U0149,2022-08-19,Premium,Asia,SMB
+U0150,2023-10-17,Basic,Europe,Enterprise
+U0151,2022-06-20,Free,South America,SMB
+U0152,2023-06-25,Basic,Asia,SMB
+U0153,2022-02-05,Basic,Europe,Consumer
+U0154,2023-06-09,Basic,South America,Consumer
+U0155,2022-06-09,Basic,North America,Consumer
+U0156,2023-11-30,Basic,Asia,Consumer
+U0157,2022-08-31,Basic,North America,Enterprise
+U0158,2022-03-27,Free,South America,SMB
+U0159,2023-08-01,Free,Asia,Consumer
+U0160,2023-11-13,Free,South America,Consumer
+U0161,2023-07-11,Basic,North America,SMB
+U0162,2023-07-28,Free,Asia,Consumer
+U0163,2023-10-08,Premium,North America,Consumer
+U0164,2022-01-28,Basic,South America,SMB
+U0165,2023-09-12,Premium,South America,Consumer
+U0166,2023-07-10,Premium,North America,Consumer
+U0167,2022-12-06,Premium,Asia,Consumer
+U0168,2022-11-27,Premium,North America,SMB
+U0169,2023-10-02,Basic,South America,Consumer
+U0170,2023-05-21,Basic,North America,Consumer
+U0171,2022-12-14,Free,South America,Consumer
+U0172,2023-04-18,Free,North America,Consumer
+U0173,2022-08-19,Basic,Asia,Consumer
+U0174,2022-07-09,Basic,Asia,SMB
+U0175,2022-08-13,Free,North America,Consumer
+U0176,2023-01-20,Basic,North America,SMB
+U0177,2023-01-12,Premium,Asia,Consumer
+U0178,2022-10-10,Basic,South America,Consumer
+U0179,2023-09-25,Basic,Asia,Consumer
+U0180,2023-09-20,Premium,South America,Consumer
+U0181,2022-09-16,Premium,North America,Consumer
+U0182,2022-12-25,Basic,North America,Consumer
+U0183,2023-12-11,Premium,South America,Consumer
+U0184,2023-04-01,Premium,North America,SMB
+U0185,2023-02-15,Premium,South America,Consumer
+U0186,2023-10-11,Free,Europe,SMB
+U0187,2022-11-14,Basic,Asia,Enterprise
+U0188,2023-11-08,Free,Europe,Consumer
+U0189,2022-08-13,Free,South America,Consumer
+U0190,2022-08-22,Basic,Asia,Consumer
+U0191,2023-11-15,Basic,South America,Consumer
+U0192,2023-10-26,Premium,Asia,Consumer
+U0193,2023-01-09,Free,Asia,SMB
+U0194,2023-11-03,Premium,Asia,Consumer
+U0195,2023-08-31,Basic,Asia,Consumer
+U0196,2023-04-17,Basic,South America,SMB
+U0197,2022-08-21,Premium,Asia,Consumer
+U0198,2023-11-23,Basic,Asia,SMB
+U0199,2022-04-23,Free,Europe,Consumer
+U0200,2023-05-12,Premium,North America,Consumer
+U0201,2023-03-18,Free,North America,Consumer
+U0202,2023-07-18,Free,Europe,Consumer
+U0203,2022-09-25,Premium,Europe,Enterprise
+U0204,2023-05-25,Free,South America,Consumer
+U0205,2023-01-21,Basic,South America,Enterprise
+U0206,2023-01-22,Free,South America,Consumer
+U0207,2022-04-23,Premium,Europe,Consumer
+U0208,2023-09-05,Free,Europe,Consumer
+U0209,2023-09-17,Premium,Asia,Consumer
+U0210,2022-03-22,Basic,South America,Enterprise
+U0211,2023-11-30,Free,South America,Consumer
+U0212,2022-04-23,Basic,South America,Consumer
+U0213,2022-01-02,Premium,North America,Consumer
+U0214,2023-10-04,Basic,Asia,Consumer
+U0215,2022-08-08,Free,South America,Consumer
+U0216,2023-07-20,Basic,South America,Consumer
+U0217,2022-08-13,Basic,South America,SMB
+U0218,2023-01-20,Basic,North America,Consumer
+U0219,2023-02-07,Basic,North America,Consumer
+U0220,2023-09-30,Basic,Europe,Consumer
+U0221,2022-05-10,Free,Asia,Consumer
+U0222,2022-02-22,Basic,Europe,Enterprise
+U0223,2023-11-15,Basic,Asia,Consumer
+U0224,2023-12-31,Free,North America,Consumer
+U0225,2023-11-03,Premium,South America,SMB
+U0226,2023-12-11,Basic,Europe,Consumer
+U0227,2023-02-20,Basic,South America,Consumer
+U0228,2022-09-04,Premium,Europe,Enterprise
+U0229,2023-03-15,Basic,North America,SMB
+U0230,2022-07-22,Premium,North America,Enterprise
+U0231,2022-07-03,Basic,North America,Consumer
+U0232,2022-05-03,Free,Europe,Consumer
+U0233,2023-02-05,Basic,Asia,Consumer
+U0234,2022-10-21,Basic,Europe,Consumer
+U0235,2022-10-07,Basic,Asia,SMB
+U0236,2023-09-02,Free,Europe,Consumer
+U0237,2022-07-17,Free,Europe,SMB
+U0238,2023-05-26,Free,North America,SMB
+U0239,2022-05-24,Free,South America,Consumer
+U0240,2023-09-01,Basic,South America,Consumer
+U0241,2022-07-20,Free,Asia,SMB
+U0242,2022-05-04,Basic,South America,Consumer
+U0243,2022-07-06,Basic,Europe,SMB
+U0244,2022-11-22,Basic,Europe,Consumer
+U0245,2023-04-09,Premium,North America,Consumer
+U0246,2022-12-15,Basic,North America,Consumer
+U0247,2023-10-22,Basic,South America,Enterprise
+U0248,2023-02-07,Basic,Asia,Consumer
+U0249,2022-12-12,Free,South America,SMB
+U0250,2023-05-26,Premium,South America,Consumer
+U0251,2022-05-27,Free,South America,SMB
+U0252,2022-05-28,Free,South America,SMB
+U0253,2023-12-12,Basic,Europe,Consumer
+U0254,2023-05-04,Free,Asia,Consumer
+U0255,2023-10-02,Premium,Europe,SMB
+U0256,2023-07-05,Basic,Asia,Consumer
+U0257,2022-12-04,Premium,North America,SMB
+U0258,2023-10-03,Basic,South America,Consumer
+U0259,2023-04-18,Basic,Europe,SMB
+U0260,2022-05-31,Premium,Asia,SMB
+U0261,2023-02-19,Free,North America,Enterprise
+U0262,2022-10-25,Premium,North America,Consumer
+U0263,2023-09-03,Free,South America,Consumer
+U0264,2022-09-20,Basic,Asia,Consumer
+U0265,2022-05-24,Free,Europe,Consumer
+U0266,2022-12-12,Basic,South America,Consumer
+U0267,2023-09-16,Free,Europe,Consumer
+U0268,2023-07-26,Premium,North America,SMB
+U0269,2022-01-02,Premium,Europe,Consumer
+U0270,2022-10-31,Premium,Europe,Consumer
+U0271,2022-09-11,Free,South America,SMB
+U0272,2023-10-14,Basic,Europe,Consumer
+U0273,2023-03-29,Basic,South America,Consumer
+U0274,2022-02-06,Free,North America,Enterprise
+U0275,2022-06-09,Free,South America,Enterprise
+U0276,2022-01-09,Basic,South America,Consumer
+U0277,2022-08-21,Basic,Asia,Consumer
+U0278,2022-04-09,Basic,Europe,SMB
+U0279,2023-10-21,Basic,North America,Consumer
+U0280,2022-07-27,Free,South America,Consumer
+U0281,2022-05-11,Free,North America,Consumer
+U0282,2023-02-08,Free,Asia,Consumer
+U0283,2022-06-01,Premium,Europe,Consumer
+U0284,2022-02-23,Free,South America,Consumer
+U0285,2022-04-30,Free,Europe,SMB
+U0286,2023-11-04,Free,Asia,Enterprise
+U0287,2023-09-20,Premium,Asia,Consumer
+U0288,2023-08-10,Premium,North America,SMB
+U0289,2023-09-17,Basic,South America,SMB
+U0290,2023-02-24,Basic,North America,Consumer
+U0291,2023-02-26,Basic,Asia,Consumer
+U0292,2022-04-14,Free,Europe,SMB
+U0293,2022-09-11,Premium,North America,Consumer
+U0294,2022-08-15,Basic,North America,SMB
+U0295,2022-04-22,Basic,Europe,Consumer
+U0296,2023-05-25,Basic,North America,Enterprise
+U0297,2023-04-18,Basic,Europe,Consumer
+U0298,2022-04-09,Basic,South America,Consumer
+U0299,2022-06-02,Premium,Europe,SMB
+U0300,2022-12-04,Premium,South America,Consumer
+U0301,2023-12-07,Basic,Europe,Consumer
+U0302,2022-06-12,Basic,Asia,Consumer
+U0303,2023-12-21,Free,Asia,Consumer
+U0304,2023-11-12,Basic,South America,Consumer
+U0305,2022-06-10,Free,South America,Enterprise
+U0306,2023-08-03,Basic,Asia,Consumer
+U0307,2023-02-02,Premium,South America,SMB
+U0308,2022-10-04,Basic,Europe,SMB
+U0309,2023-05-19,Basic,Europe,Enterprise
+U0310,2023-01-27,Free,Asia,Consumer
+U0311,2022-05-15,Free,North America,SMB
+U0312,2022-07-14,Basic,Europe,Consumer
+U0313,2023-02-05,Free,South America,SMB
+U0314,2023-10-02,Free,North America,SMB
+U0315,2022-02-02,Basic,North America,SMB
+U0316,2023-11-19,Basic,Europe,Consumer
+U0317,2023-04-05,Basic,Europe,SMB
+U0318,2023-04-15,Free,North America,Consumer
+U0319,2023-01-10,Basic,North America,SMB
+U0320,2022-01-22,Basic,Asia,Enterprise
+U0321,2023-11-01,Basic,South America,Consumer
+U0322,2022-02-07,Basic,Asia,Enterprise
+U0323,2022-08-18,Free,Europe,Consumer
+U0324,2022-12-31,Basic,Asia,Consumer
+U0325,2023-07-17,Basic,Asia,Consumer
+U0326,2023-03-14,Premium,Asia,Consumer
+U0327,2022-10-10,Basic,Asia,SMB
+U0328,2022-01-27,Basic,South America,Consumer
+U0329,2022-08-14,Basic,South America,Consumer
+U0330,2022-10-04,Basic,North America,Enterprise
+U0331,2023-09-01,Premium,Europe,SMB
+U0332,2022-10-11,Basic,Asia,SMB
+U0333,2023-04-26,Basic,North America,SMB
+U0334,2023-03-29,Basic,North America,SMB
+U0335,2023-10-21,Basic,North America,Consumer
+U0336,2023-05-31,Basic,South America,Consumer
+U0337,2023-07-01,Premium,Asia,SMB
+U0338,2022-07-11,Basic,Asia,Consumer
+U0339,2022-02-18,Basic,Europe,SMB
+U0340,2023-05-27,Premium,Asia,Consumer
+U0341,2022-01-17,Free,Asia,Consumer
+U0342,2022-06-21,Free,North America,Consumer
+U0343,2022-08-08,Free,Europe,SMB
+U0344,2022-06-07,Premium,Asia,Consumer
+U0345,2023-04-22,Free,South America,SMB
+U0346,2022-02-15,Free,Asia,Consumer
+U0347,2023-01-08,Free,North America,Consumer
+U0348,2023-06-02,Free,South America,SMB
+U0349,2022-04-09,Free,North America,SMB
+U0350,2022-02-06,Basic,Asia,Consumer
+U0351,2022-10-07,Basic,South America,SMB
+U0352,2022-12-15,Free,Europe,Consumer
+U0353,2023-05-12,Free,Europe,Consumer
+U0354,2022-10-29,Free,South America,Consumer
+U0355,2022-06-30,Free,South America,SMB
+U0356,2023-08-30,Basic,North America,SMB
+U0357,2022-04-09,Basic,South America,Consumer
+U0358,2023-12-01,Free,North America,SMB
+U0359,2022-04-26,Basic,Asia,Consumer
+U0360,2022-07-10,Free,North America,Consumer
+U0361,2022-09-10,Premium,South America,Consumer
+U0362,2022-06-10,Basic,South America,Consumer
+U0363,2022-09-13,Basic,Asia,Consumer
+U0364,2022-11-19,Free,South America,Consumer
+U0365,2022-05-08,Premium,South America,SMB
+U0366,2022-01-18,Free,Europe,Consumer
+U0367,2023-07-20,Free,Europe,Consumer
+U0368,2023-07-24,Free,Asia,Consumer
+U0369,2022-11-19,Free,North America,Consumer
+U0370,2023-11-17,Premium,Europe,Consumer
+U0371,2023-09-18,Basic,North America,SMB
+U0372,2022-10-15,Free,South America,Consumer
+U0373,2023-10-25,Basic,Europe,SMB
+U0374,2023-10-01,Premium,Asia,SMB
+U0375,2022-06-04,Premium,Asia,Consumer
+U0376,2023-05-05,Basic,Asia,SMB
+U0377,2023-01-21,Premium,Europe,Consumer
+U0378,2022-04-14,Premium,North America,SMB
+U0379,2023-01-28,Basic,South America,Consumer
+U0380,2022-09-03,Free,North America,Consumer
+U0381,2022-06-25,Basic,North America,Consumer
+U0382,2022-02-08,Premium,South America,Consumer
+U0383,2023-04-22,Free,South America,Consumer
+U0384,2023-11-13,Premium,Europe,Consumer
+U0385,2023-06-22,Free,Europe,Consumer
+U0386,2023-02-12,Free,Europe,Enterprise
+U0387,2023-06-09,Free,Europe,SMB
+U0388,2023-05-21,Free,Europe,Consumer
+U0389,2022-02-05,Premium,South America,Consumer
+U0390,2023-11-16,Premium,North America,SMB
+U0391,2022-01-20,Premium,Europe,SMB
+U0392,2022-11-17,Basic,Europe,SMB
+U0393,2023-05-27,Free,North America,Consumer
+U0394,2023-02-04,Basic,Europe,Consumer
+U0395,2023-10-16,Basic,North America,Consumer
+U0396,2023-04-16,Basic,North America,Consumer
+U0397,2022-05-23,Free,South America,SMB
+U0398,2022-04-02,Basic,Asia,SMB
+U0399,2022-12-20,Basic,South America,Consumer
+U0400,2023-12-28,Premium,Asia,SMB
+U0401,2022-02-20,Premium,Asia,Consumer
+U0402,2023-10-27,Basic,Asia,Consumer
+U0403,2023-11-29,Basic,Europe,Consumer
+U0404,2023-07-29,Basic,South America,Enterprise
+U0405,2022-07-09,Free,Asia,Consumer
+U0406,2022-05-05,Premium,North America,Enterprise
+U0407,2022-05-30,Premium,Europe,SMB
+U0408,2022-11-10,Basic,South America,Consumer
+U0409,2023-07-24,Free,Asia,Consumer
+U0410,2022-12-08,Free,North America,SMB
+U0411,2022-11-01,Basic,South America,Consumer
+U0412,2023-11-23,Free,South America,Enterprise
+U0413,2023-11-13,Premium,Europe,Enterprise
+U0414,2022-02-23,Free,South America,Consumer
+U0415,2023-03-20,Free,Europe,Consumer
+U0416,2023-09-05,Premium,Asia,Enterprise
+U0417,2022-09-21,Basic,Europe,SMB
+U0418,2022-02-22,Free,North America,Consumer
+U0419,2023-07-26,Free,Europe,Consumer
+U0420,2023-09-12,Free,North America,Consumer
+U0421,2022-01-05,Basic,Europe,Enterprise
+U0422,2022-04-13,Free,South America,SMB
+U0423,2022-07-15,Basic,Asia,SMB
+U0424,2022-12-16,Premium,North America,Consumer
+U0425,2022-02-16,Free,Europe,Consumer
+U0426,2023-10-18,Premium,Europe,SMB
+U0427,2022-09-26,Premium,Europe,Consumer
+U0428,2023-01-05,Free,South America,Consumer
+U0429,2023-09-28,Premium,South America,Consumer
+U0430,2022-04-16,Basic,North America,SMB
+U0431,2023-11-01,Premium,North America,Enterprise
+U0432,2023-10-21,Basic,South America,Consumer
+U0433,2023-10-19,Basic,North America,Consumer
+U0434,2022-04-30,Basic,Asia,SMB
+U0435,2023-08-27,Premium,Asia,Enterprise
+U0436,2022-02-27,Basic,South America,Consumer
+U0437,2022-12-12,Basic,North America,Consumer
+U0438,2023-04-19,Premium,Europe,Consumer
+U0439,2022-04-27,Free,Asia,SMB
+U0440,2022-05-07,Free,South America,Consumer
+U0441,2023-01-28,Free,North America,Consumer
+U0442,2023-10-03,Free,South America,SMB
+U0443,2022-02-27,Free,Europe,SMB
+U0444,2023-09-26,Premium,Asia,Consumer
+U0445,2023-05-28,Free,South America,SMB
+U0446,2022-04-06,Basic,South America,Consumer
+U0447,2023-09-30,Free,South America,Consumer
+U0448,2022-04-28,Premium,Europe,Consumer
+U0449,2023-07-14,Premium,South America,SMB
+U0450,2023-08-24,Basic,Europe,Consumer
+U0451,2023-05-03,Premium,Europe,SMB
+U0452,2022-08-25,Free,Europe,SMB
+U0453,2022-09-29,Premium,Asia,SMB
+U0454,2022-07-08,Free,Asia,SMB
+U0455,2023-12-05,Premium,South America,SMB
+U0456,2023-03-23,Free,South America,Consumer
+U0457,2023-08-04,Basic,Asia,Consumer
+U0458,2022-09-04,Basic,North America,Enterprise
+U0459,2022-03-17,Free,Asia,Consumer
+U0460,2022-06-03,Free,Europe,SMB
+U0461,2023-10-18,Free,Asia,Enterprise
+U0462,2023-03-11,Free,Europe,Consumer
+U0463,2022-03-27,Basic,South America,SMB
+U0464,2023-11-28,Free,North America,Consumer
+U0465,2022-10-12,Free,South America,Consumer
+U0466,2022-08-08,Free,Europe,Consumer
+U0467,2022-03-10,Premium,Europe,Consumer
+U0468,2022-02-16,Free,Europe,SMB
+U0469,2022-04-04,Free,North America,SMB
+U0470,2023-03-29,Free,Asia,SMB
+U0471,2022-07-23,Basic,South America,Consumer
+U0472,2022-08-06,Premium,South America,Consumer
+U0473,2023-04-19,Free,Asia,SMB
+U0474,2023-03-08,Free,South America,Consumer
+U0475,2022-12-07,Basic,North America,Enterprise
+U0476,2023-07-05,Basic,South America,SMB
+U0477,2023-09-04,Free,Europe,SMB
+U0478,2022-10-16,Basic,Asia,Enterprise
+U0479,2022-09-11,Premium,North America,Consumer
+U0480,2022-12-23,Free,Asia,SMB
+U0481,2022-01-23,Basic,North America,Consumer
+U0482,2023-06-06,Basic,Europe,Enterprise
+U0483,2022-04-10,Basic,Asia,Consumer
+U0484,2022-06-29,Free,South America,SMB
+U0485,2022-08-11,Free,North America,SMB
+U0486,2023-10-21,Premium,Asia,Consumer
+U0487,2023-03-18,Premium,South America,Consumer
+U0488,2023-08-31,Basic,Asia,SMB
+U0489,2022-11-21,Basic,Asia,Consumer
+U0490,2023-05-31,Basic,Asia,Consumer
+U0491,2022-01-16,Basic,North America,Consumer
+U0492,2022-12-02,Free,South America,Consumer
+U0493,2022-09-15,Free,Europe,SMB
+U0494,2023-05-12,Premium,North America,Consumer
+U0495,2022-06-09,Free,North America,Consumer
+U0496,2023-04-20,Premium,North America,Consumer
+U0497,2023-10-26,Free,Europe,Consumer
+U0498,2023-11-21,Free,South America,Consumer
+U0499,2023-11-06,Free,South America,Consumer
+U0500,2023-01-15,Basic,South America,Consumer
+U0501,2023-06-29,Premium,Asia,Consumer
+U0502,2023-11-22,Free,Asia,SMB
+U0503,2023-03-03,Premium,Asia,Consumer
+U0504,2023-09-05,Basic,Europe,SMB
+U0505,2022-09-25,Premium,Asia,Consumer
+U0506,2023-07-31,Free,Europe,Consumer
+U0507,2023-02-21,Premium,South America,SMB
+U0508,2022-06-17,Basic,Asia,Consumer
+U0509,2022-02-12,Free,Asia,SMB
+U0510,2023-07-10,Free,North America,SMB
+U0511,2022-10-12,Premium,Europe,Consumer
+U0512,2023-02-01,Premium,South America,SMB
+U0513,2022-01-12,Free,North America,SMB
+U0514,2023-08-30,Basic,North America,Consumer
+U0515,2022-10-29,Premium,South America,Consumer
+U0516,2022-09-10,Premium,North America,Consumer
+U0517,2023-05-14,Premium,Europe,SMB
+U0518,2022-02-04,Basic,Europe,SMB
+U0519,2023-12-28,Basic,Asia,Enterprise
+U0520,2022-03-31,Free,North America,SMB
+U0521,2023-08-28,Free,Asia,Consumer
+U0522,2023-08-25,Basic,North America,Consumer
+U0523,2023-02-22,Basic,Europe,SMB
+U0524,2022-04-25,Free,Europe,Consumer
+U0525,2023-09-09,Premium,Europe,Enterprise
+U0526,2022-07-15,Basic,North America,Consumer
+U0527,2023-05-16,Basic,Europe,Consumer
+U0528,2023-09-18,Basic,North America,SMB
+U0529,2023-05-08,Basic,Asia,SMB
+U0530,2022-03-16,Free,North America,Consumer
+U0531,2023-02-17,Free,Asia,SMB
+U0532,2023-01-11,Free,North America,Consumer
+U0533,2023-02-24,Free,Asia,SMB
+U0534,2023-12-30,Basic,Europe,SMB
+U0535,2022-10-04,Basic,Asia,SMB
+U0536,2023-11-07,Free,Europe,SMB
+U0537,2023-01-29,Basic,Europe,Consumer
+U0538,2023-04-02,Free,Asia,Consumer
+U0539,2022-07-11,Premium,North America,Enterprise
+U0540,2023-11-20,Premium,North America,Consumer
+U0541,2022-04-09,Free,South America,Enterprise
+U0542,2023-07-02,Basic,North America,Consumer
+U0543,2022-04-06,Free,South America,SMB
+U0544,2023-10-26,Basic,North America,SMB
+U0545,2023-10-25,Basic,North America,Enterprise
+U0546,2022-07-09,Free,Europe,Consumer
+U0547,2022-02-06,Basic,South America,SMB
+U0548,2023-01-04,Free,North America,Consumer
+U0549,2023-11-26,Free,South America,Consumer
+U0550,2023-06-09,Basic,Europe,SMB
+U0551,2022-10-06,Free,Europe,SMB
+U0552,2022-08-05,Basic,South America,Enterprise
+U0553,2022-09-30,Basic,Europe,Consumer
+U0554,2022-03-03,Premium,Asia,Consumer
+U0555,2023-08-19,Free,Asia,Consumer
+U0556,2023-12-30,Basic,Europe,Consumer
+U0557,2022-12-08,Basic,Asia,Consumer
+U0558,2023-02-01,Free,North America,SMB
+U0559,2023-11-30,Premium,South America,Consumer
+U0560,2022-01-19,Basic,North America,Enterprise
+U0561,2022-06-26,Basic,South America,Enterprise
+U0562,2023-09-04,Basic,Europe,SMB
+U0563,2023-01-31,Premium,North America,Enterprise
+U0564,2023-03-21,Premium,Europe,SMB
+U0565,2022-08-21,Basic,Europe,Consumer
+U0566,2022-03-17,Basic,South America,Consumer
+U0567,2022-09-22,Free,South America,Consumer
+U0568,2023-03-31,Free,South America,Consumer
+U0569,2023-12-19,Basic,North America,SMB
+U0570,2023-01-19,Free,Asia,Consumer
+U0571,2023-07-18,Basic,South America,SMB
+U0572,2023-05-21,Free,South America,SMB
+U0573,2023-01-02,Free,North America,Consumer
+U0574,2022-05-24,Basic,South America,Enterprise
+U0575,2022-03-10,Premium,North America,Consumer
+U0576,2022-04-09,Free,Europe,Consumer
+U0577,2023-01-31,Basic,South America,SMB
+U0578,2022-01-25,Premium,South America,Consumer
+U0579,2023-04-14,Free,Europe,SMB
+U0580,2023-04-29,Premium,Europe,Consumer
+U0581,2023-07-19,Free,Europe,Consumer
+U0582,2022-05-31,Free,South America,Enterprise
+U0583,2022-05-24,Premium,Asia,Consumer
+U0584,2023-07-23,Free,Asia,Consumer
+U0585,2022-02-08,Basic,Asia,Consumer
+U0586,2022-04-19,Premium,South America,Enterprise
+U0587,2023-11-24,Free,Europe,Consumer
+U0588,2022-02-11,Basic,South America,Consumer
+U0589,2022-07-05,Premium,Europe,Consumer
+U0590,2023-02-02,Free,South America,Consumer
+U0591,2022-08-11,Premium,South America,SMB
+U0592,2023-09-26,Basic,Europe,SMB
+U0593,2022-05-13,Basic,Asia,Consumer
+U0594,2022-06-12,Basic,Europe,SMB
+U0595,2022-08-03,Free,North America,Consumer
+U0596,2022-08-23,Premium,North America,Enterprise
+U0597,2023-10-20,Premium,Europe,Enterprise
+U0598,2023-08-11,Basic,South America,Consumer
+U0599,2022-01-09,Basic,North America,SMB
+U0600,2022-03-15,Basic,North America,SMB
+U0601,2023-05-07,Basic,South America,Consumer
+U0602,2022-09-10,Basic,South America,Consumer
+U0603,2022-08-18,Basic,Asia,Consumer
+U0604,2023-06-03,Basic,South America,SMB
+U0605,2022-06-23,Basic,Europe,Enterprise
+U0606,2023-10-15,Basic,Europe,SMB
+U0607,2022-06-17,Free,Asia,SMB
+U0608,2022-06-19,Free,North America,SMB
+U0609,2023-01-28,Basic,North America,SMB
+U0610,2023-09-26,Basic,South America,SMB
+U0611,2022-07-13,Basic,Europe,Consumer
+U0612,2023-06-01,Basic,North America,Consumer
+U0613,2022-01-29,Basic,Asia,SMB
+U0614,2022-06-14,Basic,Asia,Consumer
+U0615,2023-02-26,Free,Europe,SMB
+U0616,2022-12-05,Basic,Asia,Consumer
+U0617,2023-10-10,Basic,Asia,Consumer
+U0618,2023-05-11,Premium,Europe,SMB
+U0619,2022-12-31,Basic,South America,Consumer
+U0620,2022-12-08,Free,South America,Consumer
+U0621,2023-05-15,Free,Asia,Consumer
+U0622,2023-10-19,Free,South America,SMB
+U0623,2023-05-26,Basic,South America,Consumer
+U0624,2022-11-23,Free,Asia,Enterprise
+U0625,2022-08-05,Basic,South America,Consumer
+U0626,2022-10-28,Basic,Asia,Enterprise
+U0627,2022-05-12,Free,North America,Enterprise
+U0628,2022-03-11,Basic,Europe,Consumer
+U0629,2022-09-09,Free,Europe,Consumer
+U0630,2023-02-19,Basic,South America,Consumer
+U0631,2023-03-21,Free,South America,SMB
+U0632,2022-07-01,Premium,South America,Consumer
+U0633,2022-06-16,Free,Europe,Consumer
+U0634,2022-04-01,Premium,North America,Consumer
+U0635,2023-12-15,Basic,North America,Consumer
+U0636,2023-06-15,Premium,Europe,Consumer
+U0637,2022-02-08,Basic,North America,SMB
+U0638,2022-05-06,Basic,Europe,Enterprise
+U0639,2023-03-27,Basic,North America,Consumer
+U0640,2022-06-22,Basic,Asia,Consumer
+U0641,2023-10-15,Basic,Asia,Consumer
+U0642,2022-08-08,Basic,Europe,SMB
+U0643,2023-09-30,Basic,North America,Enterprise
+U0644,2022-02-27,Free,South America,SMB
+U0645,2023-10-22,Free,North America,Enterprise
+U0646,2023-04-21,Basic,Asia,Consumer
+U0647,2023-04-01,Basic,Asia,SMB
+U0648,2022-12-27,Basic,North America,SMB
+U0649,2022-01-01,Basic,North America,Consumer
+U0650,2023-01-22,Premium,South America,Enterprise
+U0651,2022-12-14,Free,South America,Consumer
+U0652,2022-07-09,Free,North America,SMB
+U0653,2023-05-20,Free,North America,Consumer
+U0654,2022-07-10,Basic,North America,Consumer
+U0655,2023-05-23,Premium,North America,SMB
+U0656,2023-01-04,Free,Europe,Consumer
+U0657,2023-02-13,Basic,North America,Consumer
+U0658,2022-04-27,Basic,South America,Consumer
+U0659,2022-05-14,Basic,Asia,SMB
+U0660,2022-02-27,Basic,Europe,Consumer
+U0661,2023-07-10,Free,North America,Consumer
+U0662,2023-11-16,Basic,Asia,Enterprise
+U0663,2023-11-03,Basic,Europe,SMB
+U0664,2022-06-22,Free,Asia,Consumer
+U0665,2022-05-29,Basic,North America,SMB
+U0666,2022-03-21,Free,North America,SMB
+U0667,2022-08-01,Basic,South America,SMB
+U0668,2022-07-22,Basic,North America,Consumer
+U0669,2022-08-17,Basic,North America,Consumer
+U0670,2023-11-07,Basic,Europe,Consumer
+U0671,2022-08-15,Free,South America,Consumer
+U0672,2023-10-21,Basic,Europe,Consumer
+U0673,2023-06-16,Free,Asia,Consumer
+U0674,2023-03-17,Free,North America,SMB
+U0675,2023-02-06,Premium,Asia,Consumer
+U0676,2022-02-16,Free,Europe,Consumer
+U0677,2022-08-21,Basic,North America,SMB
+U0678,2022-11-01,Basic,North America,Consumer
+U0679,2023-06-10,Free,Europe,Consumer
+U0680,2022-05-23,Free,Europe,SMB
+U0681,2023-02-19,Free,Europe,Consumer
+U0682,2023-05-28,Premium,Europe,SMB
+U0683,2023-01-08,Basic,Europe,SMB
+U0684,2023-07-20,Free,North America,Consumer
+U0685,2022-09-16,Basic,Europe,SMB
+U0686,2023-10-18,Basic,North America,Consumer
+U0687,2023-04-16,Free,North America,Consumer
+U0688,2022-01-12,Basic,Europe,Consumer
+U0689,2022-11-26,Basic,Europe,Consumer
+U0690,2022-12-24,Premium,South America,Enterprise
+U0691,2023-02-12,Free,North America,Consumer
+U0692,2023-10-30,Free,Europe,Consumer
+U0693,2023-01-08,Free,Europe,Consumer
+U0694,2022-01-08,Basic,Europe,Consumer
+U0695,2022-05-02,Free,South America,Consumer
+U0696,2022-12-14,Basic,South America,Consumer
+U0697,2023-11-07,Basic,Asia,SMB
+U0698,2022-03-31,Basic,North America,Consumer
+U0699,2023-10-10,Basic,Asia,Consumer
+U0700,2023-11-29,Premium,Europe,Consumer
+U0701,2022-11-12,Basic,South America,Consumer
+U0702,2022-06-27,Basic,South America,SMB
+U0703,2023-06-24,Free,Asia,Consumer
+U0704,2022-02-10,Premium,South America,Consumer
+U0705,2023-12-05,Free,Europe,Consumer
+U0706,2023-05-17,Free,South America,SMB
+U0707,2022-05-25,Free,Asia,SMB
+U0708,2022-07-20,Basic,Europe,Consumer
+U0709,2023-12-25,Free,Asia,SMB
+U0710,2023-04-06,Free,South America,SMB
+U0711,2023-07-12,Free,Asia,SMB
+U0712,2023-07-01,Free,Asia,SMB
+U0713,2022-09-10,Basic,North America,Consumer
+U0714,2023-01-25,Basic,South America,Consumer
+U0715,2023-08-17,Free,South America,Consumer
+U0716,2022-09-13,Basic,Asia,Consumer
+U0717,2023-12-10,Basic,North America,Enterprise
+U0718,2023-03-26,Free,South America,Consumer
+U0719,2022-01-10,Free,Europe,Consumer
+U0720,2022-08-30,Premium,Asia,SMB
+U0721,2022-09-08,Basic,South America,Consumer
+U0722,2022-01-05,Free,Europe,Consumer
+U0723,2022-04-29,Basic,South America,Consumer
+U0724,2023-01-09,Free,Europe,Consumer
+U0725,2022-03-06,Basic,Asia,SMB
+U0726,2022-05-26,Free,South America,Consumer
+U0727,2022-08-12,Free,South America,Consumer
+U0728,2022-08-27,Free,North America,Consumer
+U0729,2022-06-26,Premium,Asia,Consumer
+U0730,2022-10-09,Basic,Europe,SMB
+U0731,2022-03-04,Free,South America,Consumer
+U0732,2022-08-05,Free,South America,Consumer
+U0733,2023-11-20,Basic,Europe,Enterprise
+U0734,2023-04-06,Free,Asia,SMB
+U0735,2023-09-02,Free,North America,Consumer
+U0736,2022-04-15,Premium,North America,Consumer
+U0737,2022-04-09,Free,South America,SMB
+U0738,2023-05-26,Basic,Europe,SMB
+U0739,2023-01-20,Premium,South America,Consumer
+U0740,2023-02-09,Free,Europe,Enterprise
+U0741,2023-06-02,Free,North America,Consumer
+U0742,2023-04-21,Free,Asia,Consumer
+U0743,2023-12-10,Premium,Europe,Consumer
+U0744,2023-10-07,Premium,North America,Consumer
+U0745,2023-03-13,Basic,South America,SMB
+U0746,2022-01-23,Free,Europe,Consumer
+U0747,2023-07-19,Basic,Asia,Consumer
+U0748,2023-11-08,Premium,South America,SMB
+U0749,2023-12-15,Basic,South America,Consumer
+U0750,2023-04-03,Premium,North America,Consumer
+U0751,2022-03-24,Premium,Europe,Consumer
+U0752,2022-05-25,Basic,South America,Consumer
+U0753,2022-03-26,Basic,Asia,Consumer
+U0754,2022-03-19,Free,Europe,SMB
+U0755,2023-04-02,Free,Asia,Consumer
+U0756,2022-01-01,Basic,South America,Consumer
+U0757,2022-02-20,Free,Asia,SMB
+U0758,2023-11-16,Premium,North America,SMB
+U0759,2023-12-18,Premium,Asia,Consumer
+U0760,2023-03-22,Basic,Europe,Consumer
+U0761,2023-03-25,Free,Asia,Consumer
+U0762,2023-05-03,Free,Asia,Consumer
+U0763,2022-02-03,Free,North America,Consumer
+U0764,2022-12-14,Basic,Asia,Consumer
+U0765,2022-04-05,Basic,Asia,Enterprise
+U0766,2022-03-13,Premium,South America,Consumer
+U0767,2023-07-05,Basic,South America,SMB
+U0768,2022-06-03,Premium,Europe,Consumer
+U0769,2022-09-07,Premium,South America,SMB
+U0770,2023-11-05,Free,South America,SMB
+U0771,2023-03-14,Premium,South America,SMB
+U0772,2022-04-28,Free,South America,Consumer
+U0773,2022-11-02,Free,North America,Consumer
+U0774,2022-09-25,Basic,South America,Consumer
+U0775,2022-02-23,Free,North America,SMB
+U0776,2022-08-24,Basic,North America,Consumer
+U0777,2023-01-24,Basic,South America,Consumer
+U0778,2023-02-05,Basic,Asia,Consumer
+U0779,2023-09-16,Free,North America,Consumer
+U0780,2022-10-30,Basic,Asia,Consumer
+U0781,2022-07-26,Basic,Asia,Consumer
+U0782,2022-08-17,Basic,South America,Enterprise
+U0783,2023-08-01,Basic,Europe,SMB
+U0784,2022-03-16,Free,South America,Enterprise
+U0785,2023-03-11,Basic,Europe,Consumer
+U0786,2022-04-13,Free,Europe,SMB
+U0787,2023-02-26,Basic,South America,SMB
+U0788,2023-12-05,Basic,South America,SMB
+U0789,2022-11-02,Basic,Europe,SMB
+U0790,2022-04-08,Basic,South America,Consumer
+U0791,2022-12-01,Premium,Europe,SMB
+U0792,2023-03-11,Premium,Asia,Consumer
+U0793,2023-03-23,Premium,South America,Consumer
+U0794,2022-11-04,Premium,Asia,Consumer
+U0795,2022-09-06,Free,North America,Enterprise
+U0796,2022-06-15,Free,Asia,SMB
+U0797,2023-04-26,Basic,Asia,Enterprise
+U0798,2022-12-01,Free,Europe,SMB
+U0799,2023-06-26,Basic,Asia,Consumer
+U0800,2022-04-16,Free,South America,Consumer
+U0801,2023-07-17,Basic,Europe,Consumer
+U0802,2022-03-22,Basic,North America,Consumer
+U0803,2022-05-13,Basic,South America,Consumer
+U0804,2022-05-18,Basic,North America,Consumer
+U0805,2022-07-03,Premium,Asia,Consumer
+U0806,2023-02-05,Basic,South America,Enterprise
+U0807,2022-11-26,Premium,South America,Consumer
+U0808,2023-05-23,Free,North America,SMB
+U0809,2022-03-10,Premium,South America,SMB
+U0810,2023-06-30,Basic,South America,Consumer
+U0811,2022-02-22,Free,South America,Consumer
+U0812,2023-03-26,Free,Asia,Consumer
+U0813,2022-07-24,Basic,North America,Consumer
+U0814,2022-05-06,Free,South America,SMB
+U0815,2022-02-12,Free,Europe,Consumer
+U0816,2022-04-21,Basic,Europe,Consumer
+U0817,2023-10-25,Basic,Europe,Consumer
+U0818,2022-07-02,Basic,Europe,Enterprise
+U0819,2022-04-05,Premium,Asia,SMB
+U0820,2023-01-09,Basic,South America,SMB
+U0821,2023-06-04,Basic,North America,Consumer
+U0822,2022-12-26,Free,South America,SMB
+U0823,2023-11-27,Basic,Asia,SMB
+U0824,2022-10-08,Free,Europe,SMB
+U0825,2022-07-14,Premium,Asia,Enterprise
+U0826,2022-07-14,Premium,South America,Consumer
+U0827,2023-10-29,Basic,North America,Enterprise
+U0828,2022-04-03,Free,Asia,Enterprise
+U0829,2023-11-03,Premium,North America,Consumer
+U0830,2022-03-02,Basic,Asia,Consumer
+U0831,2023-09-26,Free,North America,Enterprise
+U0832,2022-02-20,Free,North America,Consumer
+U0833,2023-02-07,Basic,Europe,Consumer
+U0834,2022-01-05,Free,North America,Enterprise
+U0835,2023-04-11,Premium,Europe,Consumer
+U0836,2023-08-27,Basic,South America,Consumer
+U0837,2023-11-13,Free,South America,Consumer
+U0838,2023-06-18,Premium,Europe,Consumer
+U0839,2023-02-09,Free,Europe,Consumer
+U0840,2023-05-28,Basic,Asia,Consumer
+U0841,2023-10-07,Free,Asia,SMB
+U0842,2022-08-21,Free,Asia,Consumer
+U0843,2023-06-08,Basic,South America,SMB
+U0844,2022-12-12,Basic,Asia,SMB
+U0845,2022-02-15,Basic,North America,Consumer
+U0846,2023-06-30,Basic,North America,SMB
+U0847,2022-03-19,Basic,Asia,Consumer
+U0848,2023-12-31,Free,North America,Consumer
+U0849,2022-03-14,Free,South America,Consumer
+U0850,2022-09-06,Premium,North America,Enterprise
+U0851,2022-02-16,Basic,South America,Consumer
+U0852,2022-05-01,Basic,Europe,Consumer
+U0853,2022-08-02,Free,Europe,SMB
+U0854,2022-08-27,Free,Europe,Consumer
+U0855,2022-02-25,Basic,Europe,Consumer
+U0856,2022-12-16,Premium,North America,Consumer
+U0857,2022-04-17,Basic,Asia,SMB
+U0858,2022-02-17,Premium,North America,SMB
+U0859,2023-07-27,Basic,South America,Consumer
+U0860,2022-12-03,Free,North America,Consumer
+U0861,2022-01-26,Basic,North America,Consumer
+U0862,2022-09-14,Free,South America,SMB
+U0863,2022-01-08,Free,Europe,Consumer
+U0864,2023-09-17,Premium,Europe,Consumer
+U0865,2022-09-10,Basic,Europe,Consumer
+U0866,2023-11-23,Basic,Asia,Consumer
+U0867,2023-12-20,Free,South America,Consumer
+U0868,2022-10-30,Free,South America,Consumer
+U0869,2023-10-01,Free,North America,Consumer
+U0870,2022-02-25,Free,Asia,SMB
+U0871,2023-12-27,Basic,Europe,Consumer
+U0872,2023-06-10,Free,Asia,Enterprise
+U0873,2023-04-19,Basic,South America,Consumer
+U0874,2022-01-28,Free,South America,SMB
+U0875,2022-03-19,Free,North America,SMB
+U0876,2022-08-04,Free,North America,Consumer
+U0877,2023-01-21,Basic,South America,Consumer
+U0878,2022-12-31,Basic,Europe,SMB
+U0879,2023-10-28,Basic,Europe,Consumer
+U0880,2023-06-10,Basic,Asia,Enterprise
+U0881,2023-11-30,Basic,South America,Consumer
+U0882,2022-11-08,Free,South America,Enterprise
+U0883,2022-01-07,Free,Europe,Consumer
+U0884,2022-01-03,Premium,Europe,SMB
+U0885,2023-09-15,Basic,South America,SMB
+U0886,2022-12-29,Free,North America,SMB
+U0887,2023-05-23,Premium,South America,Consumer
+U0888,2022-10-01,Basic,South America,SMB
+U0889,2023-05-21,Free,Europe,Consumer
+U0890,2022-01-15,Basic,Europe,SMB
+U0891,2022-07-11,Basic,North America,Consumer
+U0892,2023-09-23,Basic,North America,SMB
+U0893,2023-04-30,Free,Asia,Consumer
+U0894,2022-01-28,Free,South America,SMB
+U0895,2023-12-15,Basic,Europe,SMB
+U0896,2022-02-08,Basic,North America,SMB
+U0897,2022-09-30,Premium,Asia,Consumer
+U0898,2022-08-19,Basic,Asia,Consumer
+U0899,2022-03-27,Free,Europe,Enterprise
+U0900,2023-04-19,Basic,Europe,Consumer
+U0901,2022-05-06,Free,Asia,Consumer
+U0902,2023-06-21,Basic,North America,SMB
+U0903,2022-05-25,Basic,Asia,SMB
+U0904,2023-06-09,Free,South America,Consumer
+U0905,2022-07-31,Basic,South America,SMB
+U0906,2022-01-25,Free,Europe,SMB
+U0907,2023-08-03,Free,North America,Consumer
+U0908,2023-01-29,Free,North America,Enterprise
+U0909,2022-03-08,Free,South America,Consumer
+U0910,2022-08-21,Premium,Asia,Consumer
+U0911,2022-04-19,Basic,Europe,Consumer
+U0912,2022-05-26,Free,Asia,Consumer
+U0913,2022-04-21,Basic,Asia,Enterprise
+U0914,2022-08-16,Free,Asia,Consumer
+U0915,2022-04-21,Premium,North America,Consumer
+U0916,2023-04-15,Basic,South America,Consumer
+U0917,2022-02-03,Basic,North America,Consumer
+U0918,2023-09-15,Free,South America,Consumer
+U0919,2023-01-04,Basic,Europe,Consumer
+U0920,2023-08-18,Basic,Europe,Consumer
+U0921,2023-07-08,Premium,Asia,SMB
+U0922,2023-03-01,Free,South America,Consumer
+U0923,2023-09-05,Free,South America,Consumer
+U0924,2023-06-02,Premium,South America,Consumer
+U0925,2023-11-23,Basic,Asia,SMB
+U0926,2022-10-09,Free,Asia,Consumer
+U0927,2022-11-16,Free,Europe,Consumer
+U0928,2023-03-19,Premium,North America,Consumer
+U0929,2022-11-11,Free,South America,Enterprise
+U0930,2023-01-12,Basic,South America,Consumer
+U0931,2022-10-16,Basic,North America,SMB
+U0932,2023-03-13,Free,South America,Consumer
+U0933,2023-10-24,Basic,Asia,Consumer
+U0934,2022-10-04,Free,Asia,SMB
+U0935,2023-12-11,Free,South America,Consumer
+U0936,2023-08-05,Basic,Asia,SMB
+U0937,2023-05-18,Premium,Asia,Enterprise
+U0938,2023-09-16,Basic,South America,SMB
+U0939,2023-05-31,Basic,Europe,Consumer
+U0940,2022-12-16,Free,North America,SMB
+U0941,2023-03-22,Free,Asia,Consumer
+U0942,2022-12-16,Free,Europe,SMB
+U0943,2023-08-30,Free,Asia,SMB
+U0944,2023-10-26,Free,Asia,SMB
+U0945,2022-05-17,Free,North America,Consumer
+U0946,2022-08-31,Free,Asia,Consumer
+U0947,2023-06-27,Free,North America,Consumer
+U0948,2022-02-09,Basic,North America,SMB
+U0949,2022-08-17,Premium,North America,Consumer
+U0950,2023-07-02,Free,Europe,Consumer
+U0951,2022-08-11,Premium,South America,SMB
+U0952,2022-01-06,Premium,Europe,Consumer
+U0953,2022-11-18,Free,South America,Consumer
+U0954,2023-04-13,Basic,South America,Consumer
+U0955,2022-03-16,Basic,North America,Consumer
+U0956,2022-01-04,Basic,Asia,Consumer
+U0957,2023-10-08,Free,North America,Consumer
+U0958,2022-04-28,Basic,Asia,Consumer
+U0959,2023-08-29,Free,South America,Consumer
+U0960,2023-05-19,Basic,North America,SMB
+U0961,2023-07-28,Basic,Asia,Consumer
+U0962,2023-03-17,Basic,Europe,Consumer
+U0963,2022-07-13,Basic,Asia,Enterprise
+U0964,2023-12-16,Basic,North America,Consumer
+U0965,2023-01-27,Free,Europe,Consumer
+U0966,2022-01-26,Free,Asia,SMB
+U0967,2023-03-11,Premium,Asia,Enterprise
+U0968,2022-06-22,Free,Asia,SMB
+U0969,2022-10-27,Free,Asia,SMB
+U0970,2023-10-07,Free,Asia,SMB
+U0971,2022-11-22,Free,Europe,Consumer
+U0972,2023-02-14,Premium,South America,SMB
+U0973,2022-04-28,Basic,Europe,Consumer
+U0974,2023-12-25,Premium,Europe,Enterprise
+U0975,2022-08-13,Basic,Europe,Consumer
+U0976,2023-06-16,Basic,South America,Consumer
+U0977,2022-04-23,Free,North America,Consumer
+U0978,2022-05-20,Basic,South America,SMB
+U0979,2023-07-13,Free,Europe,Consumer
+U0980,2022-01-01,Premium,Asia,SMB
+U0981,2022-03-31,Premium,Asia,SMB
+U0982,2023-10-16,Free,Europe,Consumer
+U0983,2022-11-16,Premium,Asia,SMB
+U0984,2023-07-04,Premium,Europe,SMB
+U0985,2022-05-19,Basic,Asia,SMB
+U0986,2023-05-26,Free,South America,Consumer
+U0987,2022-09-16,Basic,North America,Consumer
+U0988,2023-11-04,Basic,North America,Consumer
+U0989,2023-11-21,Free,South America,Consumer
+U0990,2022-01-10,Free,South America,Enterprise
+U0991,2022-09-18,Basic,Europe,Consumer
+U0992,2023-10-12,Free,Europe,SMB
+U0993,2022-06-21,Basic,Europe,Consumer
+U0994,2022-01-13,Premium,Asia,Consumer
+U0995,2022-06-17,Premium,Europe,SMB
+U0996,2023-10-04,Free,South America,SMB
+U0997,2023-08-19,Premium,North America,Consumer
+U0998,2022-11-17,Free,Asia,Consumer
+U0999,2022-11-15,Free,Europe,Consumer
+U1000,2023-09-05,Basic,Asia,Consumer
